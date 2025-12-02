@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Menu Vertical</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.vertical-nav {
+    width: 200px;
+    background-color: #0037ff;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+}
+
+.vertical-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.vertical-nav li {
+    margin-bottom: 12px;
+}
+
+.vertical-nav a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    display: block;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+.vertical-nav a:hover {
+    background-color: #1a5cff;
+}
+
+.main-content {
+    margin-left: 220px; /* laisse de l'espace pour le menu */
+    padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<nav class="vertical-nav">
+    <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#programmes">Programmes</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="main-content">
+    <h1>Bienvenue sur notre site</h1>
+    <p>Voici le contenu principal de la page.</p>
+</div>
+
+</body>
+</html>
